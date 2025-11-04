@@ -2,7 +2,7 @@ const gameScores = [14, 21, 33, 42, 59];
 const favoriteThings = ["raindrops", "whikers", "bright", "warm"];
 const voters = [{ name: "Alice", age: 42 }, { name: "Bob", age: 77 }];
 
-function getLastItem<PlaceholderType>(array: PlaceholderType[]) {
+function getLastItem<T>(array: T[]): T | undefined {
     return array[array.length-1];
 }
 
